@@ -339,7 +339,7 @@ const WelcomeModal: React.FC<{ onComplete: () => void }> = ({ onComplete }) => {
     return (
         <div className="fixed inset-0 z-[100] flex items-center justify-center bg-gray-900 transition-opacity duration-500 opacity-100 data-[closed=true]:opacity-0" data-closed={!visible}>
             <div className="text-center animate-fade-in">
-                <img src="https://i.ibb.co/PZJv90w6/logo.png" alt="Starter Home" className="h-20 w-auto mx-auto mb-6 opacity-90" />
+                <img src={resolvePublicAsset('/logo.png')} alt="Starter Home" className="h-20 w-auto mx-auto mb-6 opacity-90" />
                 <h1 className="text-4xl text-white font-light tracking-widest uppercase">Panel Handlowca</h1>
                 <div className="mt-4 w-16 h-1 bg-[#6E8809] mx-auto"></div>
             </div>
@@ -606,8 +606,8 @@ export const OfferGenerator: React.FC = () => {
         gallery2: defaultHouseMedia.gallery2,
         interior: 'https://starterhome.pl/wp-content/uploads/2025/10/ujecie-1-scaled.png',
         floorPlan: getDefaultFloorPlanSrc(selectedHouse.id),
-        advisor: 'https://i.ibb.co/j9NzkpfG/Krystian.jpg',
-        logo: 'https://i.ibb.co/PZJv90w6/logo.png',
+        advisor: resolvePublicAsset('/krystian.jpg'),
+        logo: resolvePublicAsset('/logo.png'),
         decorLeaf: 'https://starterhome.pl/wp-content/uploads/2025/12/cropped-Favicon.png',
         // 4 Tech Images
         techRoof: '/przekroj-dachu.webp',
